@@ -16,7 +16,7 @@
   "license": "UNLICENSED",
   "devDependencies": {
     "html-validate": "^11.21.1",
-    "playwright": "^1.65.1"
+    "playwright": "^1.65.2"
   },
   "engines": {
     "node": ">=26"
