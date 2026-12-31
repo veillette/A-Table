@@ -15,7 +15,7 @@
   },
   "license": "UNLICENSED",
   "devDependencies": {
-    "html-validate": "^11.28.0",
+    "html-validate": "^11.30.0",
     "playwright": "^1.66.1"
   },
   "engines": {
